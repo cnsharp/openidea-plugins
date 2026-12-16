@@ -4,3 +4,8 @@ repository = "https://github.com/cnsharp/eye-care-themes-openidea"
 version = "0.1.0"
 package = "https://github.com/cnsharp/eye-care-themes-openidea/releases/download/v0.1.0/cnsharp.eyecare-0.1.0.oiplugin"
 sha256 = "9a98e5687915404e2901cf633e45f605d525d78d78d56b5b0a5aa3546d0913c2"
+
+[[versions]]
+version = "0.2.0"
+package = "https://github.com/cnsharp/eye-care-themes-openidea/releases/download/v0.2.0/cnsharp.eyecare-0.2.0.oiplugin"
+sha256 = "3e64403552b7ff91a98bf8babc7565720ab942f5b5878a99350d40a1eb99780c"
