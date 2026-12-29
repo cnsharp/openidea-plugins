@@ -1,0 +1,6 @@
+repository = "https://github.com/cnsharp/YOLO-OpenIDEA"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/cnsharp/YOLO-OpenIDEA/releases/download/v0.1.0/cnsharp.agent-yolo-0.1.0.oiplugin"
+sha256 = "2134b2b7a7c171ec277fdb14eab1eadf67505826a1f440f846fa6d3dc77de44c"
